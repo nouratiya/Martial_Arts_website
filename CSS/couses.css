@@ -1,0 +1,130 @@
+:root {
+    --primary-color: #d32f2f;
+    --secondary-color: #1a237e;
+    --accent-color: #ff9800;
+    --dark-color: #121212;
+    --font-heading: 'Oswald', sans-serif;
+    --font-body: 'Roboto', sans-serif;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: #f8f9fa;
+}
+
+/* Hero Section */
+.courses-hero {
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('../images/courses-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.courses-hero h1 {
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+}
+
+/* Section Titles */
+.section-title {
+    font-family: var(--font-heading);
+    color: var(--secondary-color);
+    border-bottom: 3px solid var(--accent-color);
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+/* Course Cards */
+.course-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 15px;
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2) !important;
+}
+
+.course-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(211, 47, 47, 0.1);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.price {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    font-family: var(--font-heading);
+}
+
+/* Class Cards */
+.class-card {
+    transition: all 0.3s ease;
+    border-left: 4px solid var(--primary-color) !important;
+}
+
+.class-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1) !important;
+}
+
+/* Martial Arts Cards */
+.martial-art-card {
+    transition: all 0.3s ease;
+}
+
+.martial-art-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+.art-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+/* Table styling */
+.table th {
+    background-color: var(--secondary-color) !important;
+    color: white;
+    font-family: var(--font-heading);
+}
+
+.class-cell {
+    background: #f8f9fa;
+    border-radius: 5px;
+}
+
+/* Day Tabs */
+.list-group-item.active {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .courses-hero {
+        padding: 60px 0;
+    }
+    
+    .courses-hero h1 {
+        font-size: 2rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+}
